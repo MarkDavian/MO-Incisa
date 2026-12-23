@@ -6,7 +6,13 @@ Free for non-commercial use with visible credit to **Marc Davian**. Commercial u
 
 Бесплатно для некоммерческих проектов при обязательном указании **Marc Davian**. Для коммерческих проектов, платных заказов и рекламы заранее получите письменное согласие. [Условия использования](LICENSE) · [Примеры подписей](ATTRIBUTION.md) · [Запрос на коммерческую лицензию](mailto:contact@memoria-obscura.com)
 
-## Начертания
+## [Incisa 05 · European Latin](Incisa05)
+
+[TTF](Incisa05/fonts/ttf) · [WOFF2](Incisa05/fonts/woff2) · [Контрольные суммы](Incisa05/SHA256SUMS.txt)
+
+Девять расширенных начертаний по 388 кодовых позиций. Для знаков используйте Signature 04.
+
+## Исходные начертания
 
 | Семейство | Начертания | Версия |
 |---|---|---|
